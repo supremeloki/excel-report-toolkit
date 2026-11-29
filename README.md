@@ -98,6 +98,21 @@ ReportError
 pytest tests/ -v
 ```
 
+## 📊 Sample data
+
+`examples/` holds a realistic quarterly export and the report the tool renders
+from it, so you can see the output before writing any configuration:
+
+| File | What it is |
+|---|---|
+| `examples/sales-q3.xlsx` | 6,000 orders: id, date, region, product, revenue, units |
+| `examples/report-q3.xlsx` | grouped by region, revenue and units totalled per group |
+| `examples/make_sample.py` | rebuilds both files |
+
+```bash
+python examples/make_sample.py
+```
+
 ## 📝 Code Quality
 
 - Full type hints (`X | None` style)
